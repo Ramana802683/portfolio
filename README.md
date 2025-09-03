@@ -1,2 +1,2 @@
 Its My Portfolio
-live Preview https://github.com/Ramana802683/portfolio/
+live Preview https://ramana802683.github.io/portfolio/
